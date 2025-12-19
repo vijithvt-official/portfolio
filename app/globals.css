@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::selection {
+    @apply bg-neutral-900 text-white;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+}
